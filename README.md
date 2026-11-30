@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Ingrid Sofronea 👋
 
-<!--
-**ingrid310706/ingrid310706** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Second-year **Computer Science** student at **Babeș-Bolyai University**, Cluj-Napoca (program taught in English)  
+🔍 Interested in **Artificial Intelligence** and **Cybersecurity**  
+💼 Open to **internships** and **working student** roles  
+🤝 Volunteer at Societatea Hermes , non-profit organization.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech I've worked with
+
+Java
+C++
+Python
+C
+SQL
+Linux
+
+### 📌 Featured projects
+
+| [Toy Language Interpreter](https://github.com/ingrid310706/toy-language-interpreter) | Interpreter for a small imperative language with heap, concurrency and a GUI | Java |
+
+### 🌱 Currently learning
+Databases · Computer Networks · Functional & Logic Programming (Lisp, Prolog) · Advanced Programming · Machine learning basics 
+
+### 📫 Contact
+[LinkedIn](www.linkedin.com/in/ingrid-sofronea-542267453) · ingrid.sofronea@gmail.com
